@@ -1,0 +1,18 @@
+h1 {
+    color: olive;
+}
+
+body {
+    background-color: lightyellow;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+button {
+    background-color: olive;
+    color: white;
+    border-radius: 15px;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 2px;
+}
